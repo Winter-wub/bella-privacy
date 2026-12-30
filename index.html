@@ -20,13 +20,14 @@
 <p>เฉพาะการฝึกที่คุณทำเสร็จในแอป (และระดับความเหนื่อยที่คุณให้ ถ้าบันทึกจากนาฬิกา) และเฉพาะเมื่อคุณเปิดตัวเลือกนี้เอง ของที่บันทึกลงแอปสุขภาพแล้วจะอยู่ที่นั่นตามการจัดการของ Apple</p>
 <h2>สิ่งที่แอปเก็บไว้ในเครื่อง</h2>
 <p>คำตอบของแต่ละวันและความรู้สึกที่คุณกด แผนการนอนและการตั้งค่า สถานะ เช่น ป่วยหรือบาดเจ็บ พร้อมโน้ตที่คุณเขียน โปรแกรมและบันทึกการฝึก ประวัติปลุก และถ้าใช้ AI ก็มีแชท รูปที่แนบ เรื่องที่ให้ Bella จำ รายการสิ่งที่ส่งไปแล้ว และยอดค่าใช้จ่ายโดยประมาณ</p>
-<p>ไฟล์เหล่านี้ไม่ถูกสำรองขึ้น iCloud ของคุณ ข้อมูลที่ต้องแสดงบนนาฬิกาจะส่งจาก iPhone ไปนาฬิกาของคุณโดยตรงผ่านระบบของ Apple</p>
+<p>ไฟล์เหล่านี้ไม่ถูกสำรองขึ้น iCloud ของคุณ แต่การตั้งค่าบางอย่าง เช่น เวลานอนบนนาฬิกาและการตั้งปลุก อาจอยู่ในข้อมูลสำรองของเครื่อง ข้อมูลที่ต้องแสดงบนนาฬิกาจะส่งจาก iPhone ไปนาฬิกาของคุณโดยตรงผ่านระบบของ Apple</p>
 <h2>เมื่อคุณใช้ AI (ไม่บังคับ)</h2>
 <p>แอปใช้ได้ครบโดยไม่ต้องมี AI ถ้าคุณอยากใช้ ต้องใส่ API key ของคุณเองจากบริษัท AI (Anthropic, Google, OpenAI หรือ OpenRouter) หรือใส่ที่อยู่เซิร์ฟเวอร์ของคุณเอง</p>
 <ul>
 <li>API key เก็บใน Keychain ของ iPhone ไม่ขึ้น iCloud ไม่อยู่ในไฟล์ส่งออก และส่งไปยังบริษัทหรือเซิร์ฟเวอร์นั้นเท่านั้น</li>
 <li>ก่อนส่งครั้งแรก แอปจะบอกว่าจะส่งอะไรไปที่ไหน และรอให้คุณตกลง ถ้าเปลี่ยนบริษัทจะถามใหม่</li>
 <li>เมื่อคุณถาม แอปส่งคำถาม คำถามกับคำตอบก่อนหน้าของวันเดียวกัน ตัวเลขสรุปในชนิดที่คุณอนุญาตและคำถามนั้นต้องใช้ หน้าที่คุณเปิดอยู่ และเรื่องที่คุณให้ Bella จำ</li>
+<li>ถ้าคุณกด “ช่วยเลือกสิ่งที่ควรจำจากแชตนี้” แอปส่งคำถามที่คุณพิมพ์ในแชตนั้นไม่เกิน 12 ข้อ ซึ่งอาจเป็นของวันก่อน ๆ พร้อมเรื่องที่ให้ Bella จำไว้แล้ว</li>
 <li>โน้ตของสถานะส่งเมื่อคุณเปิดตัวเลือกเท่านั้น รูปส่งเมื่อคุณแนบเท่านั้น โดยลบสถานที่ เวลา และข้อมูลกล้องออกก่อน</li>
 <li>ไม่ส่งข้อมูลดิบจากแอปสุขภาพ ชื่ออุปกรณ์ ชื่อหรืออีเมลของคุณ แต่สิ่งที่คุณพิมพ์จะถูกส่งตามที่พิมพ์</li>
 </ul>
@@ -64,13 +65,14 @@
 <p>Only workouts you finish in the app (and your effort rating, when saved from the watch), and only if you turn that option on. What is saved there stays in the Health app, managed by Apple.</p>
 <h2>What the app keeps on your device</h2>
 <p>Each day’s answer and how you said you felt, your sleep plan and settings, statuses such as ill or injured with any note you write, routines and training logs, alarm history, and, if you use AI, chats, attached photos, things you asked Bella to remember, a record of what was sent and an estimate of spending.</p>
-<p>These files are not backed up to your iCloud. What the watch needs goes directly from your iPhone to your watch through Apple’s system.</p>
+<p>These files are not backed up to your iCloud, but some settings, such as sleep times on the watch and alarm settings, may be part of your device backup. What the watch needs goes directly from your iPhone to your watch through Apple’s system.</p>
 <h2>If you use AI (optional)</h2>
 <p>The app works fully without it. To use it you add your own API key from an AI company (Anthropic, Google, OpenAI or OpenRouter), or the address of your own server.</p>
 <ul>
 <li>The key is kept in the iPhone Keychain, does not go to iCloud or into exports, and is sent only to that company or server.</li>
 <li>Before the first send the app says what will go where and waits for you to agree. It asks again if you change companies.</li>
 <li>When you ask, the app sends your question, earlier questions and answers from the same day, summary figures of the kinds you allowed that the question needs, the page you are on, and things you asked Bella to remember.</li>
+<li>If you press “Suggest what to remember from this chat”, the app sends up to 12 questions you typed in that chat, which may be from earlier days, with the things you already asked Bella to remember.</li>
 <li>A status note is sent only if you turn that on. A photo is sent only when you attach it, with its location, time and camera data removed first.</li>
 <li>Raw Health data, device names, your name and your email are not sent. What you type is sent as you typed it.</li>
 </ul>
